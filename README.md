@@ -56,6 +56,38 @@ This saves and activates `user/gilt` for your profile, without a plugin or Gatew
 
 OpenClaw uses `accent` for heading and link text as well as controls, unlike shadcn's selection-surface token. This target therefore uses sovereign gold in dark mode and a deeper bronze in light mode, with contrasting text on filled accent controls. Keep **Accent color** on **Theme default** to use these colors; a manually selected swatch overrides them.
 
+## In every app
+
+Real screenshots of each app running its Gilt theme. Ghostty and WezTerm supply the terminal colours behind the terminal apps.
+
+<details>
+<summary>Open the app gallery</summary>
+
+<table>
+<tr>
+<td><b>Neovim</b><br><img loading="lazy" width="420" alt="Gilt in Neovim" src="screenshots/neovim.webp"></td>
+<td><b>Helix</b><br><img loading="lazy" width="420" alt="Gilt in Helix" src="screenshots/helix.webp"></td>
+</tr>
+<tr>
+<td><b>VS Code</b><br><img loading="lazy" width="420" alt="Gilt in VS Code" src="screenshots/vscode.webp"></td>
+<td><b>bat</b><br><img loading="lazy" width="420" alt="Gilt in bat" src="screenshots/bat.webp"></td>
+</tr>
+<tr>
+<td><b>Claude Code</b><br><img loading="lazy" width="420" alt="Gilt in Claude Code" src="screenshots/claude-code.webp"></td>
+<td><b>Pi</b><br><img loading="lazy" width="420" alt="Gilt in Pi" src="screenshots/pi.webp"></td>
+</tr>
+<tr>
+<td><b>Starship</b><br><img loading="lazy" width="420" alt="Gilt Starship prompt" src="screenshots/starship.webp"></td>
+<td><b>tuios</b><br><img loading="lazy" width="420" alt="Gilt in tuios" src="screenshots/tuios.webp"></td>
+</tr>
+<tr>
+<td><b>shadcn / tweakcn</b><br><img loading="lazy" width="420" alt="Gilt on tweakcn" src="screenshots/tweakcn.webp"></td>
+<td></td>
+</tr>
+</table>
+
+</details>
+
 ## Palette at a glance
 
 ![Gilt theme palette](palette.svg)
