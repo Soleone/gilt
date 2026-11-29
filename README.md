@@ -143,6 +143,13 @@ python3 scripts/build.py --check     # fail if anything is stale
 python3 scripts/build.py --contrast  # WCAG contrast of every text role
 ```
 
+After a palette change, retake the app screenshots. Both scripts need Docker; the browser one also needs agent-browser, zip and FFmpeg.
+
+```bash
+scripts/screenshots/capture.sh   # terminal apps, recorded with VHS (one .tape per app)
+scripts/screenshots/browser.sh   # VS Code and tweakcn
+```
+
 ## License
 
 Gilt is released under the [MIT License](LICENSE).
