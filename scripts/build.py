@@ -10,7 +10,8 @@ templates/<path> renders to <path>, static/<path> is copied to <path> verbatim.
 Placeholders: {{ name }} or {{ name | filter | filter(arg) }}, where name is a
 colors.toml key, an [extra] tone, a role, or ansiN. Filters: lower, upper, bare
 (no leading #), alpha(0..1) (#RRGGBBAA), mix(other, 0..1) (solid blend toward
-another colour), oklch (CSS oklch()). {{ generated }} is the do-not-edit notice.
+another colour), oklch (CSS oklch()), slate (Unreal linear RGBA).
+{{ generated }} is the do-not-edit notice.
 """
 
 import argparse
@@ -71,13 +72,14 @@ def unit(arg, filter_name):
     return a
 
 
+def srgb_to_linear(byte):
+    c = byte / 255
+    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+
 def oklch(hex_value):
     """Return (L, C, H) for an sRGB hex colour, per Bjorn Ottosson's OKLab."""
-    def linear(c):
-        c /= 255
-        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
-
-    r, g, b = (linear(x) for x in bytes.fromhex(hex_value.lstrip("#")[:6]))
+    r, g, b = map(srgb_to_linear, bytes.fromhex(hex_value.lstrip("#")[:6]))
     l = (0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b) ** (1 / 3)
     m = (0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b) ** (1 / 3)
     s = (0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b) ** (1 / 3)
@@ -109,6 +111,11 @@ def apply_filter(hex_value, name, arg, names):
     if name == "oklch":
         L, C, H = oklch(hex_value)
         return f"oklch({L:.4f} {C:.4f} {H:.4f})"
+    if name == "slate":
+        rgba = bytes.fromhex(hex_value.lstrip("#"))
+        r, g, b = map(srgb_to_linear, rgba[:3])
+        a = rgba[3] / 255 if len(rgba) == 4 else 1.0
+        return f"(R={r:.6f},G={g:.6f},B={b:.6f},A={a:.6f})"
     raise BuildError(f"unknown filter {name!r}")
 
 

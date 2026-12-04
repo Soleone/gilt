@@ -32,6 +32,7 @@ git clone https://github.com/Soleone/gilt.git && cd gilt
 | WezTerm | `cp apps/wezterm/Gilt.toml ~/.config/wezterm/colors/`, then `config.color_scheme = "Gilt"` |
 | Helix | `cp apps/helix/themes/gilt.toml ~/.config/helix/themes/`, then `theme = "gilt"` |
 | VS Code | `cd apps/vscode && npx @vscode/vsce package && code --install-extension gilt-theme-0.1.0.vsix`, then pick **Gilt** |
+| Unreal Engine 5 | Import [`apps/unreal-engine/Gilt.json`](apps/unreal-engine/Gilt.json) under **Editor Preferences → Appearance → Active Theme** (see below) |
 | bat | `cp apps/bat/themes/Gilt.tmTheme "$(bat --config-dir)/themes/" && bat cache --build`, then `--theme=Gilt` |
 | Starship | merge `apps/starship/gilt-palette.toml` into `~/.config/starship.toml`, or use the full example `apps/starship/starship.toml` |
 | Claude Code | `mkdir -p ~/.claude/themes && cp apps/claude-code/gilt.json ~/.claude/themes/`, then pick **Gilt** in `/theme` |
@@ -55,6 +56,13 @@ The generated [`apps/openclaw/gilt.json`](apps/openclaw/gilt.json) is an OpenCla
 This saves and activates `user/gilt` for your profile, without a plugin or Gateway restart. Select **Gilt** in appearance settings afterward to switch between dark, light, and system mode. After regenerating the theme, repeat the import with the same ID to update the saved copy. The file is the definition itself, not a complete tool-call payload.
 
 OpenClaw uses `accent` for heading and link text as well as controls, unlike shadcn's selection-surface token. This target therefore uses sovereign gold in dark mode and a deeper bronze in light mode, with contrasting text on filled accent controls. Keep **Accent color** on **Theme default** to use these colors; a manually selected swatch overrides them.
+
+### Unreal Engine 5 on Windows
+
+1. In Unreal Editor, go to **Edit → Editor Preferences → General → Appearance**.
+2. Next to **Active Theme**, click **Import a theme from a file on your computer** and open [`apps/unreal-engine/Gilt.json`](apps/unreal-engine/Gilt.json). Select **Gilt** in the dropdown if it isn't already active.
+
+If importing fails or you're replacing an older Gilt export, close the editor, copy `Gilt.json` into `%LOCALAPPDATA%\UnrealEngine\Slate\Themes` (create the folder if needed), and reopen the editor. Select **Dark** in the same dropdown to switch back. This changes the editor's Slate colors, not your game or project assets.
 
 ## In every app
 
