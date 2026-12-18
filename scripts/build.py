@@ -219,7 +219,8 @@ def main():
         orphans = sorted(
             p.relative_to(ROOT)
             for d in OWNED_DIRS if (ROOT / d).exists()
-            for p in (ROOT / d).rglob("*") if p.is_file() and p not in expected
+            for p in (ROOT / d).rglob("*")
+            if p.is_file() and p not in expected and p.suffix != ".vsix"  # vsce package output
         )
 
         if args.check:
