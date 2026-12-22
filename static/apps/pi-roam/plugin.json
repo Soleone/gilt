@@ -1,0 +1,8 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "soleone.gilt-theme",
+  "version": "0.1.0",
+  "title": "Gilt Theme",
+  "description": "Applies the Gilt palette (cool obsidian, warm parchment, and sovereign gold) across Pi Roam.",
+  "default": "off"
+}

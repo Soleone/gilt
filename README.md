@@ -37,6 +37,7 @@ git clone https://github.com/Soleone/gilt.git && cd gilt
 | Starship | merge `apps/starship/gilt-palette.toml` into `~/.config/starship.toml`, or use the full example `apps/starship/starship.toml` |
 | Claude Code | `mkdir -p ~/.claude/themes && cp apps/claude-code/gilt.json ~/.claude/themes/`, then pick **Gilt** in `/theme` |
 | Pi | `cp apps/pi/gilt.json ~/.pi/agent/themes/`, then choose the `gilt` theme |
+| Pi Roam | `cp -r apps/pi-roam ~/.config/pi/server/default/plugins/soleone.gilt-theme`, then enable **Gilt Theme** on the **Plugins** page (ships off by default) |
 | OpenClaw | Import [`apps/openclaw/gilt.json`](apps/openclaw/gilt.json) with the agent's `theme` tool, then select **Gilt** (see below) |
 | tuios | `cp apps/tuios/gilt.json ~/.config/tuios/themes/` |
 | Collie | Open [`themes/gilt.collie-theme.json`](themes/gilt.collie-theme.json) raw, copy it, then **Settings → Appearance → Theme → Paste** (or **Import** the downloaded file). Dark only: pin **Dark** in the same screen |

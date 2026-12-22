@@ -1,0 +1,142 @@
+/* {{ generated }} */
+
+:root,
+:root[data-color-scheme="light"],
+:root[data-color-scheme="dark"],
+:root:not([data-color-scheme]) {
+  --semantic-color-background-canvas: light-dark({{ bright_foreground }}, {{ background }});
+  --semantic-color-background-surface: light-dark({{ light_foreground }}, {{ dark_background }});
+  --semantic-color-background-media: {{ darker_background }};
+  --semantic-color-background-activity: light-dark({{ background | alpha(0.05) }}, {{ bright_foreground | alpha(0.05) }});
+  --semantic-color-background-backdrop: {{ darker_background | alpha(0.6) }};
+  --semantic-color-background-scrim: {{ darker_background | alpha(0.6) }};
+  --semantic-color-background-scrim-hover: {{ darker_background | alpha(0.25) }};
+  --semantic-color-background-skeleton: light-dark({{ light_foreground | mix(muted, 0.25) }}, {{ lighter_background | mix(muted, 0.25) }});
+
+  --semantic-color-background-fill-primary: light-dark({{ brown }}, {{ accent }});
+  --semantic-color-background-fill-primary-hover: light-dark({{ brown | mix(background, 0.12) }}, {{ accent | mix(bright_yellow, 0.45) }});
+  --semantic-color-background-fill-primary-active: light-dark({{ brown | mix(background, 0.22) }}, {{ accent | mix(background, 0.12) }});
+  --semantic-color-background-fill-primary-neutral: light-dark({{ muted | mix(background, 0.15) }}, {{ mutedTaupe }});
+  --semantic-color-background-fill-primary-neutral-hover: light-dark({{ muted | mix(background, 0.25) }}, {{ mutedTaupe | mix(foreground, 0.2) }});
+  --semantic-color-background-fill-primary-neutral-active: light-dark({{ muted | mix(background, 0.35) }}, {{ mutedTaupe | mix(background, 0.12) }});
+  --semantic-color-background-fill-primary-information: light-dark({{ blue | mix(background, 0.3) }}, {{ bright_blue }});
+  --semantic-color-background-fill-primary-information-hover: light-dark({{ blue | mix(background, 0.4) }}, {{ bright_blue | mix(bright_foreground, 0.15) }});
+  --semantic-color-background-fill-primary-information-active: light-dark({{ blue | mix(background, 0.48) }}, {{ bright_blue | mix(background, 0.12) }});
+  --semantic-color-background-fill-primary-negative: light-dark({{ deepOxblood }}, {{ bright_red }});
+  --semantic-color-background-fill-primary-negative-hover: light-dark({{ deepOxblood | mix(background, 0.15) }}, {{ bright_red | mix(bright_foreground, 0.15) }});
+  --semantic-color-background-fill-primary-negative-active: light-dark({{ deepOxblood | mix(background, 0.25) }}, {{ bright_red | mix(background, 0.12) }});
+  --semantic-color-background-fill-primary-positive: light-dark({{ green | mix(background, 0.35) }}, {{ bright_green }});
+  --semantic-color-background-fill-primary-positive-hover: light-dark({{ green | mix(background, 0.45) }}, {{ bright_green | mix(bright_foreground, 0.15) }});
+  --semantic-color-background-fill-primary-positive-active: light-dark({{ green | mix(background, 0.52) }}, {{ bright_green | mix(background, 0.12) }});
+  --semantic-color-background-fill-primary-warning: light-dark({{ brown | mix(background, 0.15) }}, {{ bright_yellow }});
+  --semantic-color-background-fill-primary-warning-hover: light-dark({{ brown | mix(background, 0.25) }}, {{ bright_yellow | mix(bright_foreground, 0.15) }});
+  --semantic-color-background-fill-primary-warning-active: light-dark({{ brown | mix(background, 0.35) }}, {{ bright_yellow | mix(background, 0.12) }});
+
+  --semantic-color-background-fill-secondary: light-dark({{ light_foreground }}, {{ lighter_background }});
+  --semantic-color-background-fill-secondary-hover: light-dark({{ light_foreground | mix(foreground, 0.35) }}, {{ lighter_background | mix(foreground, 0.08) }});
+  --semantic-color-background-fill-secondary-active: light-dark({{ foreground | mix(muted, 0.15) }}, {{ lighter_background | mix(foreground, 0.14) }});
+  --semantic-color-background-fill-secondary-information: light-dark({{ blue | mix(bright_foreground, 0.82) }}, {{ blue | mix(background, 0.72) }});
+  --semantic-color-background-fill-secondary-information-hover: light-dark({{ blue | mix(bright_foreground, 0.74) }}, {{ blue | mix(background, 0.64) }});
+  --semantic-color-background-fill-secondary-information-active: light-dark({{ blue | mix(bright_foreground, 0.66) }}, {{ blue | mix(background, 0.56) }});
+  --semantic-color-background-fill-secondary-negative: light-dark({{ deepOxblood | mix(bright_foreground, 0.86) }}, {{ oxbloodSurface }});
+  --semantic-color-background-fill-secondary-negative-hover: light-dark({{ deepOxblood | mix(bright_foreground, 0.78) }}, {{ oxbloodSurface | mix(red, 0.18) }});
+  --semantic-color-background-fill-secondary-negative-active: light-dark({{ deepOxblood | mix(bright_foreground, 0.7) }}, {{ oxbloodSurface | mix(red, 0.28) }});
+  --semantic-color-background-fill-secondary-positive: light-dark({{ green | mix(bright_foreground, 0.82) }}, {{ jadeSurface }});
+  --semantic-color-background-fill-secondary-positive-hover: light-dark({{ green | mix(bright_foreground, 0.74) }}, {{ jadeSurface | mix(green, 0.18) }});
+  --semantic-color-background-fill-secondary-positive-active: light-dark({{ green | mix(bright_foreground, 0.66) }}, {{ jadeSurface | mix(green, 0.28) }});
+  --semantic-color-background-fill-secondary-warning: light-dark({{ accent | mix(bright_foreground, 0.8) }}, {{ selection }});
+  --semantic-color-background-fill-secondary-warning-hover: light-dark({{ accent | mix(bright_foreground, 0.7) }}, {{ selection | mix(accent, 0.16) }});
+  --semantic-color-background-fill-secondary-warning-active: light-dark({{ accent | mix(bright_foreground, 0.6) }}, {{ selection | mix(accent, 0.26) }});
+
+  --semantic-color-background-fill-selected: light-dark({{ brown }}, {{ accent }});
+  --semantic-color-background-fill-selected-hover: light-dark({{ brown | mix(background, 0.12) }}, {{ accent | mix(bright_yellow, 0.45) }});
+  --semantic-color-background-fill-selected-active: light-dark({{ brown | mix(background, 0.22) }}, {{ accent | mix(background, 0.12) }});
+
+  --semantic-color-background-fill-inverse: light-dark({{ background }}, {{ light_foreground }});
+  --semantic-color-background-fill-inverse-hover: light-dark({{ lighter_background }}, {{ foreground }});
+  --semantic-color-background-fill-inverse-active: light-dark({{ split | mix(background, 0.5) }}, {{ bright_foreground }});
+
+  --semantic-color-background-fill-ghost-hover: light-dark({{ brown | alpha(0.09) }}, {{ accent | alpha(0.1) }});
+  --semantic-color-background-fill-ghost-active: light-dark({{ brown | alpha(0.15) }}, {{ accent | alpha(0.16) }});
+  --semantic-color-background-fill-ghost-information-hover: light-dark({{ blue | alpha(0.1) }}, {{ bright_blue | alpha(0.1) }});
+  --semantic-color-background-fill-ghost-information-active: light-dark({{ blue | alpha(0.16) }}, {{ bright_blue | alpha(0.16) }});
+  --semantic-color-background-fill-ghost-negative-hover: light-dark({{ deepOxblood | alpha(0.1) }}, {{ bright_red | alpha(0.1) }});
+  --semantic-color-background-fill-ghost-negative-active: light-dark({{ deepOxblood | alpha(0.16) }}, {{ bright_red | alpha(0.16) }});
+  --semantic-color-background-fill-ghost-neutral-hover: light-dark({{ background | alpha(0.07) }}, {{ foreground | alpha(0.08) }});
+  --semantic-color-background-fill-ghost-neutral-active: light-dark({{ background | alpha(0.12) }}, {{ foreground | alpha(0.14) }});
+  --semantic-color-background-fill-ghost-positive-hover: light-dark({{ green | alpha(0.12) }}, {{ bright_green | alpha(0.1) }});
+  --semantic-color-background-fill-ghost-positive-active: light-dark({{ green | alpha(0.18) }}, {{ bright_green | alpha(0.16) }});
+  --semantic-color-background-fill-ghost-warning-hover: light-dark({{ brown | alpha(0.1) }}, {{ bright_yellow | alpha(0.1) }});
+  --semantic-color-background-fill-ghost-warning-active: light-dark({{ brown | alpha(0.16) }}, {{ bright_yellow | alpha(0.16) }});
+
+  --semantic-color-background-fill-data-viz-100: {{ accent }};
+  --semantic-color-background-fill-data-viz-200: {{ orange }};
+  --semantic-color-background-fill-data-viz-300: {{ green }};
+  --semantic-color-background-fill-data-viz-400: {{ cyan }};
+  --semantic-color-background-fill-data-viz-500: {{ magenta }};
+  --semantic-color-background-fill-data-viz-600: {{ blue }};
+  --semantic-color-background-fill-data-viz-700: {{ red }};
+  --semantic-color-background-fill-data-viz-800: {{ brown }};
+  --semantic-color-background-fill-data-viz-900: {{ bright_yellow }};
+  --semantic-color-background-fill-data-viz-1000: {{ bright_cyan }};
+
+  --semantic-color-background-switch: light-dark({{ muted }}, {{ border }});
+  --semantic-color-background-switch-knob: light-dark({{ bright_foreground }}, {{ darker_background }});
+
+  --semantic-color-border-primary: light-dark({{ muted | mix(background, 0.1) }}, {{ border }});
+  --semantic-color-border-secondary: light-dark({{ foreground | mix(muted, 0.35) }}, {{ split | mix(background, 0.45) }});
+  --semantic-color-border-edge: light-dark({{ background | alpha(0.12) }}, {{ bright_foreground | alpha(0.12) }});
+  --semantic-color-border-information: light-dark({{ blue | mix(background, 0.25) }}, {{ info }});
+  --semantic-color-border-negative: light-dark({{ deepOxblood }}, {{ error }});
+  --semantic-color-border-positive: light-dark({{ green | mix(background, 0.3) }}, {{ success }});
+  --semantic-color-border-warning: light-dark({{ brown }}, {{ warning }});
+
+  --semantic-color-focus-ring: light-dark({{ brown }}, {{ accent }});
+  --semantic-color-focus-ring-negative: light-dark({{ deepOxblood }}, {{ error }});
+  --semantic-color-focus-ring-positive: light-dark({{ green | mix(background, 0.3) }}, {{ success }});
+  --semantic-color-focus-ring-warning: light-dark({{ brown }}, {{ warning }});
+  --semantic-color-focus-halo: light-dark({{ brown | alpha(0.35) }}, {{ accent | alpha(0.45) }});
+  --semantic-color-focus-halo-negative: light-dark({{ deepOxblood | alpha(0.35) }}, {{ error | alpha(0.45) }});
+
+  --semantic-color-text-primary: light-dark({{ background }}, {{ foreground }});
+  --semantic-color-text-secondary: light-dark({{ muted | mix(background, 0.28) }}, {{ dim_text }});
+  --semantic-color-text-link: light-dark({{ blue | mix(background, 0.35) }}, {{ link }});
+  --semantic-color-text-information: light-dark({{ blue | mix(background, 0.35) }}, {{ info }});
+  --semantic-color-text-negative: light-dark({{ deepOxblood }}, {{ error }});
+  --semantic-color-text-positive: light-dark({{ green | mix(background, 0.38) }}, {{ success }});
+  --semantic-color-text-warning: light-dark({{ brown | mix(background, 0.2) }}, {{ warning }});
+
+  --semantic-color-text-on-primary-fill: light-dark({{ bright_foreground }}, {{ darker_background }});
+  --semantic-color-text-on-inverse-fill: light-dark({{ bright_foreground }}, {{ background }});
+  --semantic-color-text-on-media: {{ bright_foreground }};
+  --semantic-color-text-on-secondary-fill: light-dark({{ background }}, {{ light_foreground }});
+  --semantic-color-text-on-secondary-fill-information: light-dark({{ blue | mix(background, 0.5) }}, {{ bright_blue | mix(bright_foreground, 0.25) }});
+  --semantic-color-text-on-secondary-fill-negative: light-dark({{ deepOxblood | mix(background, 0.25) }}, {{ bright_red | mix(bright_foreground, 0.25) }});
+  --semantic-color-text-on-secondary-fill-positive: light-dark({{ green | mix(background, 0.55) }}, {{ bright_green | mix(bright_foreground, 0.25) }});
+  --semantic-color-text-on-secondary-fill-warning: light-dark({{ brown | mix(background, 0.35) }}, {{ bright_yellow | mix(bright_foreground, 0.25) }});
+  --semantic-color-icon-on-selected-fill: light-dark({{ bright_foreground }}, {{ darker_background }});
+
+  --semantic-color-logo-earendil: light-dark({{ background }}, {{ foreground }});
+  --semantic-color-logo-monochrome: light-dark({{ background }}, {{ foreground }});
+  --semantic-color-logo-wordmark: light-dark({{ background }}, {{ foreground }});
+
+  --semantic-color-text-code: light-dark({{ background }}, {{ foreground }});
+  --semantic-color-text-code-comment: light-dark({{ muted | mix(background, 0.2) }}, {{ comment }});
+  --semantic-color-text-code-function: light-dark({{ brown | mix(background, 0.15) }}, {{ function }});
+  --semantic-color-text-code-keyword: light-dark({{ deepOxblood }}, {{ keyword }});
+  --semantic-color-text-code-number: light-dark({{ green | mix(background, 0.38) }}, {{ number }});
+  --semantic-color-text-code-punctuation: light-dark({{ muted | mix(background, 0.15) }}, {{ punctuation }});
+  --semantic-color-text-code-string: light-dark({{ green | mix(background, 0.38) }}, {{ string }});
+  --semantic-color-text-code-type: light-dark({{ magenta | mix(background, 0.3) }}, {{ type }});
+  --semantic-color-text-code-variable: light-dark({{ blue | mix(background, 0.35) }}, {{ variable }});
+
+  --semantic-color-text-message-sender-1: light-dark({{ brown | mix(background, 0.15) }}, {{ accent }});
+  --semantic-color-text-message-sender-2: light-dark({{ cyan | mix(background, 0.38) }}, {{ bright_cyan }});
+  --semantic-color-text-message-sender-3: light-dark({{ green | mix(background, 0.38) }}, {{ bright_green }});
+  --semantic-color-text-message-sender-4: light-dark({{ magenta | mix(background, 0.32) }}, {{ bright_magenta }});
+  --semantic-color-text-message-sender-5: light-dark({{ blue | mix(background, 0.35) }}, {{ bright_blue }});
+  --semantic-color-text-message-sender-6: light-dark({{ orange | mix(background, 0.25) }}, {{ orange }});
+
+  --semantic-shadow-popup: light-dark(2px 4px 16px 0px {{ background | alpha(0.18) }}, 2px 4px 16px 0px {{ darker_background | alpha(0.75) }});
+  --semantic-shadow-sticky: light-dark(0px 4px 8px 0px {{ background | alpha(0.1) }}, 0px 4px 8px 0px {{ darker_background | alpha(0.4) }});
+}
